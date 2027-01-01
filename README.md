@@ -2,6 +2,8 @@
 
 Opens on a map of cafés around you. Filter them by Wi-Fi, outlets, noise and seating, save favorites and post reviews.
 
+**Live demo:** https://sipnooki.vercel.app
+
 Next.js 16, PostgreSQL (Drizzle ORM), Google Maps and Places, Better Auth.
 
 ## Run it
@@ -20,6 +22,8 @@ Open http://localhost:3000. It starts with 14 invented cafés placed around wher
 No Docker? Copy `.env.example` to `.env`, set `DATABASE_URL` to any PostgreSQL database (Neon has a free tier), set `BETTER_AUTH_SECRET` to a long random string, then skip the `docker` line.
 
 ## Switch to real cafés
+
+For testing, a free [Maps Demo Key](https://mapsplatform.google.com/maps-demo-key/) works for both variables, with no card needed. It allows 100 requests a day per API. For a public launch, use billed keys:
 
 1. In the Google Cloud console, turn on billing, **Places API (New)** and **Maps JavaScript API**.
 2. Make two keys and put them in `.env`:
