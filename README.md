@@ -2,7 +2,7 @@
 
 Opens on a map of cafés around you. Filter them by Wi-Fi, outlets, noise and seating, save favorites and post reviews.
 
-**Live demo:** https://sipnooki.vercel.app
+**Live demo:** https://sipnook-app.vercel.app
 
 Next.js 16, PostgreSQL (Drizzle ORM), Google Maps and Places, Better Auth.
 
